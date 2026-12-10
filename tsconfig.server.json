@@ -1,0 +1,18 @@
+{
+  "compilerOptions": {
+    "target": "ES2022",
+    "module": "ESNext",
+    "moduleResolution": "bundler",
+    "lib": ["ES2022"],
+    "strict": true,
+    "esModuleInterop": true,
+    "skipLibCheck": true,
+    "forceConsistentCasingInFileNames": true,
+    "outDir": "dist",
+    "rootDir": "server",
+    "resolveJsonModule": true,
+    "declaration": false
+  },
+  "include": ["server/src/**/*"],
+  "exclude": ["node_modules", "web", "dist"]
+}

@@ -1,0 +1,27 @@
+# dependencies
+node_modules/
+
+# build outputs
+dist/
+web/dist/
+
+# runtime data - never commit: SQLite DB, encrypted keystore, backups, logs
+data/
+*.db
+*.db-shm
+*.db-wal
+*.log
+
+# secrets
+.env
+.env.*
+*.keystore.json
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
+
+# temp
+.tmp*
+*.tmp.db
